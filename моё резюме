@@ -1,2 +1,5 @@
 git clone https://github.com/7dwcqx2rz7/my-resume.git
 cd my-resume
+git add index.html
+git commit -m "Добавлено резюме на HTML/CSS"
+git push origin main
